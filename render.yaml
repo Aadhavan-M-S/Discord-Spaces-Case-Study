@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: discord-spaces-case-study
+    buildCommand: echo "No build required"
+    staticPublishPath: .
